@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://midnightsatellite.space/space/sitemap.xml
 Sitemap: https://midnightsatellite.space/explorer/sitemap.xml
+Sitemap: https://midnightsatellite.space/sitemap.xml

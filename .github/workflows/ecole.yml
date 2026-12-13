@@ -1,0 +1,19 @@
+# Rebuilds /ecole/ (French school page) from the English school page every day, and on demand.
+name: ecole
+on:
+  schedule: [{ cron: '17 5 * * *' }]
+  workflow_dispatch:
+  push: { paths: ['scripts/build_ecole.py', '.github/workflows/ecole.yml'] }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fsSL https://raw.githubusercontent.com/Midnightsatellite/school/main/index.html -o /tmp/school.html
+      - run: python3 scripts/build_ecole.py /tmp/school.html
+      - run: |
+          git config user.name pages-bot
+          git config user.email pages-bot@users.noreply.github.com
+          git add ecole/index.html
+          git diff --cached --quiet || (git commit -m "ecole: rebuild from school page" && git push)
