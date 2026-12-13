@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://midnightsatellite.github.io/space/sitemap.xml
-Sitemap: https://midnightsatellite.github.io/explorer/sitemap.xml
+Sitemap: https://midnightsatellite.space/space/sitemap.xml
+Sitemap: https://midnightsatellite.space/explorer/sitemap.xml
