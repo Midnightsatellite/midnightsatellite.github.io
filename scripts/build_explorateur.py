@@ -60,6 +60,10 @@ s = s.replace("S + '?", "S + '?lang=fr&")                                       
 s = s.replace(f'{S}/school/', f'{S}/ecole/').replace(f'{S}/space/planets/"', f'{S}/space/planets/fr/"')
 s = s.replace('https://www.youtube.com/@MidnightSatellite?sub_confirmation=1', 'https://www.youtube.com/@MidnightSatelliteFR?sub_confirmation=1')
 
+# 4. Files that stay in the English page's folder (Shorts list, tour video)
+s = s.replace("fetch('shorts.json", "fetch('/explorer/shorts.json")
+s = re.sub(r"""(["'])galaxy-tour-""", r"\1/explorer/galaxy-tour-", s)
+
 out.parent.mkdir(exist_ok=True)
 out.write_text(s, encoding='utf-8')
 print(f'explorateur/index.html written, {len(s)} bytes; {len(missing)} dictionary texts not found')

@@ -411,8 +411,8 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
   <section id="short" class="wrap section">
     <div class="card short">
       <a class="short-pic short-vid" id="tourLink" href="https://youtube.com/shorts/F8Jgv31Ezlw" target="_blank" rel="noopener" data-goatcounter-click="lp-galaxy-tour-video">
-        <video id="tourVid" muted loop playsinline preload="none" poster="galaxy-tour-en.jpg" aria-label="Le tour de l'univers en 30 secondes, filmé dans Space Explorer">
-          <source src="galaxy-tour-en.mp4" type="video/mp4">
+        <video id="tourVid" muted loop playsinline preload="none" poster="/explorer/galaxy-tour-en.jpg" aria-label="Le tour de l'univers en 30 secondes, filmé dans Space Explorer">
+          <source src="/explorer/galaxy-tour-en.mp4" type="video/mp4">
         </video>
         <span class="vid-chip" aria-hidden="true"><i></i><span id="vidChip">EN DIRECT DANS SPACE EXPLORER</span></span>
         <span class="play" aria-hidden="true">▶</span>
@@ -433,7 +433,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
   (()=>{ let fr=false; try { fr=('fr'||localStorage.getItem('ss_lang')||((navigator.language||'').startsWith('fr')?'fr':'en'))==='fr'; } catch(e){}
     const v=document.getElementById('tourVid'); if(!v) return;
     if(fr){ const u='https://youtube.com/shorts/OZTn-Yl4NdA'; document.getElementById('tourLink').href=u; document.getElementById('tourBtn').href=u;
-      v.poster='galaxy-tour-fr.jpg'; v.querySelector('source').src='galaxy-tour-fr.mp4'; document.getElementById('vidChip').textContent='EN DIRECT DANS SPACE EXPLORER';
+      v.poster='/explorer/galaxy-tour-fr.jpg'; v.querySelector('source').src='/explorer/galaxy-tour-fr.mp4'; document.getElementById('vidChip').textContent='EN DIRECT DANS SPACE EXPLORER';
       document.querySelectorAll('#short [data-fr]').forEach(e=>e.textContent=e.dataset.fr); }
     const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
     if('IntersectionObserver' in window && !reduce){ new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ if(v.preload==='none'){v.preload='auto';v.load();} v.play().catch(()=>{}); v.parentElement.classList.add('playing'); } else v.pause(); }),{threshold:.35}).observe(v); }
@@ -472,7 +472,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
     const T=fr?{sm:'ALERTE ROUGE ! NOUVEAU SHORT ! 🚀',big:'ALERTE ROUGE ! UN NOUVEAU SHORT SPATIAL VIENT D\u2019ATTERRIR ! 🚀',go:'▶ Regarder',lab:'NOUVEAU SUR LA CHAÎNE',h:'Les derniers Shorts spatiaux 🚀',p:'De petits voyages dans l\u2019espace en moins d\u2019une minute. Un nouveau chaque semaine !',nw:'NOUVEAU',cl:'Fermer'}
                 :{sm:'ALERTE ROUGE ! NOUVEAU SHORT ! 🚀',big:'ALERTE ROUGE ! UN NOUVEAU SHORT VIENT D\'ATTERRIR ! 🚀',go:'▶ Regarder',lab:'NOUVEAU SUR LA CHAÎNE',h:'Les derniers Shorts sur l\'espace 🚀',p:'De petits voyages dans l\'espace en moins d\'une minute. Un nouveau chaque semaine !',nw:'NEW',cl:'Fermer'};
     const $=id=>document.getElementById(id), esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-    fetch('shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
+    fetch('/explorer/shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
       const it=(j.items||[]).filter(x=>/^[\w-]{6,20}$/.test(x.id)); if(!it.length) return;
       const now=Date.now(), fresh=x=>now-Date.parse(x.published)<7*864e5, url=x=>'https://youtube.com/shorts/'+x.id, th=x=>'https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg';
       // latest row
@@ -667,7 +667,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
     (()=>{ let fr=false; try{ fr=('fr'||localStorage.getItem('ss_lang')||((navigator.language||'').startsWith('fr')?'fr':'en'))==='fr'; }catch(e){}
       const log=document.querySelector('#news .log'); if(!log) return;
       const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-      fetch('shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
+      fetch('/explorer/shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
         (j.items||[]).filter(x=>/^[\w-]{6,20}$/.test(x.id)).slice(0,6).forEach((x,i)=>{
           const d=new Date(x.published), day=d.toLocaleDateString(fr?'fr-FR':'en-GB',{day:'numeric',month:'long',year:'numeric'}).toUpperCase();
           const e=document.createElement('div'); e.className='ent short'; e.dataset.date=x.published.slice(0,10);
@@ -740,7 +740,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
       <a href="https://midnightsatellite.space/space/?lang=fr" target="_blank" rel="noopener">Explorer gratuitement</a>
       <a href="#kids">Pour les enfants et les classes</a>
       <a data-goatcounter-click="lp-planets-footer" href="https://midnightsatellite.space/space/planets/fr/" data-fr="🪐 Les planètes en 3D">🪐 Les planètes en 3D</a>
-      <a data-goatcounter-click="lp-schools-footer" href="https://midnightsatellite.space/ecole/?ref=explorer-footer" target="_blank" rel="noopener">🏫 For schools</a>
+      <a data-goatcounter-click="lp-schools-footer" href="https://midnightsatellite.space/ecole/?ref=explorer-footer" target="_blank" rel="noopener">🏫 Pour les écoles</a>
       <a href="#news">Nouveautés</a>
       <a href="#contact">Contact et avis</a>
       <a data-goatcounter-click="lp-subscribe-footer" href="https://www.youtube.com/@MidnightSatelliteFR?sub_confirmation=1" target="_blank" rel="noopener">🔔 S'abonner sur YouTube</a>
