@@ -1,0 +1,24 @@
+# Rebuilds the French pages from their English originals every day, and on demand:
+#   /ecole/        from the school page   (Midnightsatellite/school, index.html)
+#   /explorateur/  from the landing page  (Midnightsatellite/explorer, index.html) + scripts/explorateur-fr.json
+name: french-pages
+on:
+  schedule: [{ cron: '17 5 * * *' }]
+  workflow_dispatch:
+  push: { paths: ['scripts/**', '.github/workflows/french-pages.yml'] }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/Midnightsatellite/school/main/index.html -o /tmp/school.html
+          curl -fsSL https://raw.githubusercontent.com/Midnightsatellite/explorer/main/index.html -o /tmp/explorer.html
+      - run: python3 scripts/build_ecole.py /tmp/school.html
+      - run: python3 scripts/build_explorateur.py /tmp/explorer.html
+      - run: |
+          git config user.name pages-bot
+          git config user.email pages-bot@users.noreply.github.com
+          git add ecole/index.html explorateur/index.html
+          git diff --cached --quiet || (git commit -m "French pages: rebuild from the English pages" && git push)

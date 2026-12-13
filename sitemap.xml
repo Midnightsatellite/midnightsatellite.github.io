@@ -7,4 +7,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://midnightsatellite.space/school/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/ecole/"/></url>
   <url><loc>https://midnightsatellite.space/school/guide.html</loc></url>
+  <url><loc>https://midnightsatellite.space/explorateur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://midnightsatellite.space/explorer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/explorateur/"/></url>
 </urlset>
