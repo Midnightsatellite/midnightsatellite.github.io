@@ -472,7 +472,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
     const T=fr?{sm:'ALERTE ROUGE ! NOUVEAU SHORT ! 🚀',big:'ALERTE ROUGE ! UN NOUVEAU SHORT SPATIAL VIENT D\u2019ATTERRIR ! 🚀',go:'▶ Regarder',lab:'NOUVEAU SUR LA CHAÎNE',h:'Les derniers Shorts spatiaux 🚀',p:'De petits voyages dans l\u2019espace en moins d\u2019une minute. Un nouveau chaque semaine !',nw:'NOUVEAU',cl:'Fermer'}
                 :{sm:'ALERTE ROUGE ! NOUVEAU SHORT ! 🚀',big:'ALERTE ROUGE ! UN NOUVEAU SHORT VIENT D\'ATTERRIR ! 🚀',go:'▶ Regarder',lab:'NOUVEAU SUR LA CHAÎNE',h:'Les derniers Shorts sur l\'espace 🚀',p:'De petits voyages dans l\'espace en moins d\'une minute. Un nouveau chaque semaine !',nw:'NEW',cl:'Fermer'};
     const $=id=>document.getElementById(id), esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-    fetch('/explorer/shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
+    fetch('/explorer/shorts-fr.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
       const it=(j.items||[]).filter(x=>/^[\w-]{6,20}$/.test(x.id)); if(!it.length) return;
       const now=Date.now(), fresh=x=>now-Date.parse(x.published)<7*864e5, url=x=>'https://youtube.com/shorts/'+x.id, th=x=>'https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg';
       // latest row
@@ -667,7 +667,7 @@ footer{position:relative;z-index:1;background:rgba(3,5,15,.9);border-top:1px sol
     (()=>{ let fr=false; try{ fr=('fr'||localStorage.getItem('ss_lang')||((navigator.language||'').startsWith('fr')?'fr':'en'))==='fr'; }catch(e){}
       const log=document.querySelector('#news .log'); if(!log) return;
       const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-      fetch('/explorer/shorts.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
+      fetch('/explorer/shorts-fr.json?t='+Math.floor(Date.now()/600000)).then(r=>r.json()).then(j=>{
         (j.items||[]).filter(x=>/^[\w-]{6,20}$/.test(x.id)).slice(0,6).forEach((x,i)=>{
           const d=new Date(x.published), day=d.toLocaleDateString(fr?'fr-FR':'en-GB',{day:'numeric',month:'long',year:'numeric'}).toUpperCase();
           const e=document.createElement('div'); e.className='ent short'; e.dataset.date=x.published.slice(0,10);
