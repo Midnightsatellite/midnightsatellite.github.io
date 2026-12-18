@@ -58,6 +58,7 @@ s = s.replace("new URLSearchParams(location.search).get('lang')", "'fr'")       
 s = s.replace(f'href="{S}/space/"', f'href="{S}/space/?lang=fr"').replace(f'{S}/space/?', f'{S}/space/?lang=fr&').replace('?lang=fr&lang=fr', '?lang=fr')
 s = s.replace("S + '?", "S + '?lang=fr&")                                               # links built by the page's script
 s = s.replace(f'{S}/school/', f'{S}/ecole/').replace(f'{S}/space/planets/"', f'{S}/space/planets/fr/"')
+s = s.replace(f'{S}/space/terms.html"', f'{S}/space/terms.html?lang=fr"').replace(f'{S}/space/privacy.html"', f'{S}/space/privacy.html?lang=fr"')
 s = s.replace('https://www.youtube.com/@MidnightSatellite?sub_confirmation=1', 'https://www.youtube.com/@MidnightSatelliteFR?sub_confirmation=1')
 
 # 4. Files that stay in the English page's folder (Shorts list, tour video)
