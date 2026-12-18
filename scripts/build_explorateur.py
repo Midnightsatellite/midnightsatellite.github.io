@@ -64,6 +64,7 @@ s = s.replace(f'{S}/space/learn/"', f'{S}/space/learn/fr/"').replace(f'{S}/space
 s = s.replace('href="/about/"', 'href="/about/?lang=fr"').replace('href="/play/"', 'href="/play/?lang=fr"')
 s = s.replace(f'{S}/space/terms.html"', f'{S}/space/terms.html?lang=fr"').replace(f'{S}/space/privacy.html"', f'{S}/space/privacy.html?lang=fr"')
 s = s.replace('https://www.youtube.com/@MidnightSatellite?sub_confirmation=1', 'https://www.youtube.com/@MidnightSatelliteFR?sub_confirmation=1')
+s = s.replace('https://www.youtube.com/@MidnightSatellite/shorts', 'https://www.youtube.com/@MidnightSatelliteFR/shorts')
 
 # 4. Files that stay in the English page's folder (Shorts list, tour video)
 s = s.replace("fetch('shorts.json", "fetch('/explorer/shorts-fr.json")      # French Shorts from @MidnightSatelliteFR
