@@ -38,7 +38,7 @@ section{padding:56px 0}
 h2{font:700 clamp(28px,4vw,38px)/1.15 'Space Grotesk',sans-serif;margin:0 0 18px}
 p{margin:0 0 16px}
 .big{font-size:21px;color:#dfe4ff}
-.gal{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:26px}
+.gal{display:grid;grid-auto-flow:dense;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:26px}
 @media(min-width:820px){.gal{grid-template-columns:repeat(3,1fr)}}
 .gal figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/5}
 .gal figure.w{grid-column:span 2;aspect-ratio:auto}
@@ -64,6 +64,8 @@ p{margin:0 0 16px}
 .split{display:grid;gap:28px;align-items:center}
 @media(min-width:820px){.split{grid-template-columns:1fr 1fr}}
 .split img{border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.me-photo{display:grid;gap:24px;align-items:center}@media(min-width:820px){.me-photo{grid-template-columns:340px 1fr}}
+.me-photo figure{margin:0}.me-photo img{border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}@media(min-width:820px){.me-photo img{aspect-ratio:3/5}}.me-photo figcaption{color:var(--mut);font-size:14px;margin-top:8px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btns a{text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-weight:600;font-size:16px}
 .btns a.go{background:var(--gold);color:#1a1300;border-color:var(--gold)}
@@ -100,9 +102,12 @@ footer a{color:var(--mut);text-decoration:none}
   </div></section>
 
   <section class="alt"><div class="wrap">
-    <div class="narrow" style="margin:0">
+    <div class="me-photo">
+      <figure><img src="img/ksc-5614-us.jpg" alt="At Kennedy Space Center, 6 January 2024" loading="lazy"><figcaption>At Kennedy Space Center, 6 January 2024</figcaption></figure>
+      <div>
       <h2>A day at Kennedy Space Center</h2>
       <p>On 6 January 2024 I spent a whole day at Kennedy Space Center in Florida. I took more than 150 photos. Standing under real rockets, next to a capsule that came back from space, made it all feel close for the first time. These are a few of my favourites.</p>
+    </div>
     </div>
     <div class="gal">
       <figure><img src="img/ksc-5615.jpg" alt="The Vehicle Assembly Building at Kennedy Space Center" loading="lazy"><figcaption>The Vehicle Assembly Building, where Moon rockets were put together</figcaption></figure>
@@ -181,9 +186,12 @@ footer a{color:var(--mut);text-decoration:none}
   </div></section>
 
   <section class="alt"><div class="wrap">
-    <div class="narrow" style="margin:0">
+    <div class="me-photo">
+      <figure><img src="img/ksc-5614-us.jpg" alt="Au Kennedy Space Center, le 6 janvier 2024" loading="lazy"><figcaption>Au Kennedy Space Center, le 6 janvier 2024</figcaption></figure>
+      <div>
       <h2>Une journée au Kennedy Space Center</h2>
       <p>Le 6 janvier 2024, j'ai passé une journée entière au Kennedy Space Center, en Floride. J'ai pris plus de 150 photos. Me tenir sous de vraies fusées, à côté d'une capsule revenue de l'espace, a rendu tout cela proche pour la première fois. En voici quelques-unes de mes préférées.</p>
+    </div>
     </div>
     <div class="gal">
       <figure><img src="img/ksc-5615.jpg" alt="Le Vehicle Assembly Building du Kennedy Space Center" loading="lazy"><figcaption>Le Vehicle Assembly Building, où l'on assemblait les fusées lunaires</figcaption></figure>
