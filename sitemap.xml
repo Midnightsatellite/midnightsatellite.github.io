@@ -7,4 +7,8 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://midnightsatellite.space/about/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/about/?lang=fr"/>
   </url>
+  <url><loc>https://midnightsatellite.space/play/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://midnightsatellite.space/play/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/play/?lang=fr"/>
+  </url>
 </urlset>

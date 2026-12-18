@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space games · Midnight Satellite</title>
+<meta name="description" content="Free space games for kids and grown-ups: Galaxy Match, weekly Space Quests, Planet Passport, planet battle cards and more. No ads, no sign-up.">
+<link rel="canonical" href="https://midnightsatellite.space/play/">
+<link rel="alternate" hreflang="en" href="https://midnightsatellite.space/play/">
+<link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/play/?lang=fr">
+<meta property="og:title" content="Space games · Midnight Satellite">
+<meta property="og:image" content="https://midnightsatellite.space/space/og.jpg">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="https://midnightsatellite.space/space/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#05060f;--ink:#eef1ff;--mut:#a9b1d6;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05);--gold:#ffd27a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 600px at 75% -10%,#1d2a63 0,transparent 60%),var(--bg);color:var(--ink);font:17px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:16px 0}
+.brand{font:700 18px 'Space Grotesk',sans-serif;text-decoration:none;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);opacity:.9}
+nav a.lang{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+h1{font:700 clamp(36px,6vw,56px)/1.05 'Space Grotesk',sans-serif;margin:26px 0 12px}
+.lead{color:var(--mut);font-size:19px;max-width:34em;margin:0 0 26px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr;padding-bottom:30px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.grid{grid-template-columns:1fr 1fr 1fr}}
+a.g{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;transition:background .2s,transform .2s}
+a.g:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+a.g .e{font-size:34px;line-height:1;flex:none;width:44px;text-align:center}
+a.g b{display:block;font:700 19px 'Space Grotesk',sans-serif}
+a.g small{display:block;color:var(--mut);font-size:15px;margin:2px 0 8px}
+a.g em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--gold);border:1px solid rgba(255,210,122,.35);border-radius:999px;padding:2px 9px}
+.note{color:var(--mut);font-size:15px;border-top:1px solid var(--line);padding:18px 0}
+footer{display:flex;flex-wrap:wrap;gap:10px 18px;padding:20px 0 40px;color:var(--mut);font-size:14px}
+footer a{color:var(--mut);text-decoration:none}
+[lang=fr] .en,[lang=en] .fr{display:none!important}
+</style>
+<script data-goatcounter="https://midnightsatellite.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(() => { const q = new URLSearchParams(location.search).get('lang'); let fr;
+  if (q) fr = q === 'fr'; else { try { const s = localStorage.getItem('ss_lang'); fr = s ? s === 'fr' : /^fr/i.test(navigator.language || ''); } catch (e) { fr = /^fr/i.test(navigator.language || ''); } }
+  if (fr) { document.documentElement.lang = 'fr'; document.title = 'Jeux spatiaux · Midnight Satellite'; } })();</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/explorer/">🌙 Midnight Satellite</a>
+    <nav class="en"><a href="https://www.youtube.com/@MidnightSatellite?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube</a><a href="https://ko-fi.com/midnightsatellite" target="_blank" rel="noopener">☕ Donate</a><a href="/about/">About us</a><a class="lang" href="?lang=fr" onclick="try{localStorage.setItem('ss_lang','fr')}catch(e){}">FR</a></nav>
+    <nav class="fr"><a href="https://www.youtube.com/@MidnightSatelliteFR?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube</a><a href="https://ko-fi.com/midnightsatellite" target="_blank" rel="noopener">☕ Faire un don</a><a href="/about/?lang=fr">À propos</a><a class="lang" href="?lang=en" onclick="try{localStorage.setItem('ss_lang','en')}catch(e){}">EN</a></nav>
+  </header>
+  <main class="en">
+    <h1>🎮 Space games</h1>
+    <p class="lead">Free games about planets, stars and galaxies, for kids and grown-ups. Tap one and it opens straight away. No ads, no sign-up.</p>
+    <div class="grid">
+      <a class="g" href="https://midnightsatellite.space/space/?open=match" data-goatcounter-click="play-match"><span class="e">🌌</span><span class="t"><b>Galaxy Match</b><small>Match planets and stars through levels set in real galaxies. A daily reward is waiting.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=quests" data-goatcounter-click="play-quests"><span class="e">🗺️</span><span class="t"><b>Space Quests</b><small>A treasure hunt on the 3D map: 5 new clues every week. Find them all to win the badge.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=passport" data-goatcounter-click="play-passport"><span class="e">🛂</span><span class="t"><b>Planet Passport</b><small>Visit each planet, learn a fact, answer a question and collect its stamp.</small><em>For kids</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=battle" data-goatcounter-click="play-battle"><span class="e">⚔️</span><span class="t"><b>Space battle</b><small>Fly your ship, dodge and zap your way to a high score.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=cards" data-goatcounter-click="play-cards"><span class="e">🎴</span><span class="t"><b>Planet battle cards</b><small>Which planet is bigger, hotter or has more moons? Play your best card.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=order" data-goatcounter-click="play-order"><span class="e">🪐</span><span class="t"><b>Planet order</b><small>Put the planets back in the right order, from the Sun outwards.</small><em>For kids</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=stars" data-goatcounter-click="play-stars"><span class="e">✨</span><span class="t"><b>Connect the stars</b><small>Join the dots to draw the real constellations.</small><em>For kids</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=math" data-goatcounter-click="play-math"><span class="e">➕</span><span class="t"><b>Space math duel</b><small>Quick sums against the clock, or against a friend.</small><em>For kids</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=words" data-goatcounter-click="play-words"><span class="e">🔤</span><span class="t"><b>Space words</b><small>Guess the space word in a few tries, with a clue.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=dodge" data-goatcounter-click="play-dodge"><span class="e">☄️</span><span class="t"><b>Meteor dodge</b><small>Steer through a shower of meteors. How long can you last?</small><em>For kids</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=snake" data-goatcounter-click="play-snake"><span class="e">🐍</span><span class="t"><b>Comet snake</b><small>Grow your comet's tail without hitting it.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=breaker" data-goatcounter-click="play-breaker"><span class="e">🧱</span><span class="t"><b>Asteroid breaker</b><small>Bounce the ball and break every asteroid.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=hop" data-goatcounter-click="play-hop"><span class="e">🚀</span><span class="t"><b>Rocket hop</b><small>Tap to keep your rocket flying through the gaps.</small><em>For everyone</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=sling" data-goatcounter-click="play-sling"><span class="e">🛰️</span><span class="t"><b>Gravity slingshot</b><small>Use a planet's gravity to fling your probe to the target, like real missions do.</small><em>Harder</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=brain" data-goatcounter-click="play-brain"><span class="e">🧠</span><span class="t"><b>Space brain</b><small>Memory and logic puzzles with a space twist. Not easy!</small><em>Harder</em></span></a>
+    </div>
+    <p class="note">Games give you Galaxy coins for hints and extras. You earn them for free by playing and exploring. Any purchase always asks a grown-up first.</p>
+  </main>
+  <main class="fr">
+    <h1>🎮 Jeux spatiaux</h1>
+    <p class="lead">Des jeux gratuits sur les planètes, les étoiles et les galaxies, pour les enfants et les grands. Touche un jeu et il s'ouvre tout de suite. Sans pub, sans inscription.</p>
+    <div class="grid">
+      <a class="g" href="https://midnightsatellite.space/space/?open=match&lang=fr" data-goatcounter-click="play-match"><span class="e">🌌</span><span class="t"><b>Galaxy Match</b><small>Associe planètes et étoiles à travers des niveaux dans de vraies galaxies. Une récompense t'attend chaque jour.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=quests&lang=fr" data-goatcounter-click="play-quests"><span class="e">🗺️</span><span class="t"><b>Quêtes spatiales</b><small>Une chasse au trésor sur la carte 3D : 5 nouveaux indices chaque semaine. Trouve-les tous pour gagner le badge.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=passport&lang=fr" data-goatcounter-click="play-passport"><span class="e">🛂</span><span class="t"><b>Passeport des planètes</b><small>Visite chaque planète, apprends un fait, réponds à une question et gagne son tampon.</small><em>Pour les enfants</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=battle&lang=fr" data-goatcounter-click="play-battle"><span class="e">⚔️</span><span class="t"><b>Bataille spatiale</b><small>Pilote ton vaisseau, esquive et tire pour battre le record.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=cards&lang=fr" data-goatcounter-click="play-cards"><span class="e">🎴</span><span class="t"><b>Cartes de bataille des planètes</b><small>Quelle planète est la plus grande, la plus chaude ou a le plus de lunes ? Joue ta meilleure carte.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=order&lang=fr" data-goatcounter-click="play-order"><span class="e">🪐</span><span class="t"><b>L’ordre des planètes</b><small>Remets les planètes dans le bon ordre, en partant du Soleil.</small><em>Pour les enfants</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=stars&lang=fr" data-goatcounter-click="play-stars"><span class="e">✨</span><span class="t"><b>Relie les étoiles</b><small>Relie les points pour dessiner les vraies constellations.</small><em>Pour les enfants</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=math&lang=fr" data-goatcounter-click="play-math"><span class="e">➕</span><span class="t"><b>Duel de calcul</b><small>Des calculs rapides contre la montre, ou contre un ami.</small><em>Pour les enfants</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=words&lang=fr" data-goatcounter-click="play-words"><span class="e">🔤</span><span class="t"><b>Mots de l’espace</b><small>Devine le mot de l'espace en quelques essais, avec un indice.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=dodge&lang=fr" data-goatcounter-click="play-dodge"><span class="e">☄️</span><span class="t"><b>Pluie de météores</b><small>Faufile-toi dans une pluie de météores. Combien de temps tiendras-tu ?</small><em>Pour les enfants</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=snake&lang=fr" data-goatcounter-click="play-snake"><span class="e">🐍</span><span class="t"><b>Comète serpent</b><small>Fais grandir la queue de ta comète sans la toucher.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=breaker&lang=fr" data-goatcounter-click="play-breaker"><span class="e">🧱</span><span class="t"><b>Casse-astéroïdes</b><small>Fais rebondir la balle et casse tous les astéroïdes.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=hop&lang=fr" data-goatcounter-click="play-hop"><span class="e">🚀</span><span class="t"><b>Saut de fusée</b><small>Touche l'écran pour faire passer ta fusée entre les obstacles.</small><em>Pour tous</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=sling&lang=fr" data-goatcounter-click="play-sling"><span class="e">🛰️</span><span class="t"><b>Fronde gravitationnelle</b><small>Utilise la gravité d'une planète pour lancer ta sonde vers la cible, comme les vraies missions.</small><em>Plus difficile</em></span></a>
+      <a class="g" href="https://midnightsatellite.space/space/?open=game&g=brain&lang=fr" data-goatcounter-click="play-brain"><span class="e">🧠</span><span class="t"><b>Cerveau spatial</b><small>Des énigmes de mémoire et de logique version espace. Pas facile !</small><em>Plus difficile</em></span></a>
+    </div>
+    <p class="note">Les jeux donnent des pièces Galaxy pour des indices et des bonus. On les gagne gratuitement en jouant et en explorant. Tout achat passe toujours d'abord par un adulte.</p>
+  </main>
+  <footer><span>© Midnight Satellite</span><a href="/explorer/">Space Explorer</a><a href="https://midnightsatellite.space/space/terms.html">Terms · Conditions</a><a href="https://midnightsatellite.space/space/privacy.html">Privacy · Confidentialité</a></footer>
+</div>
+</body>
+</html>
