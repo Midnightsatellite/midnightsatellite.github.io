@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Midnight Satellite</title>
+<meta name="description" content="The story behind Midnight Satellite and Space Explorer: a French astronomy lover sharing the sky and the galaxies, one step of the journey at a time.">
+<link rel="canonical" href="https://midnightsatellite.space/about/">
+<link rel="alternate" hreflang="en" href="https://midnightsatellite.space/about/">
+<link rel="alternate" hreflang="fr" href="https://midnightsatellite.space/about/?lang=fr">
+<meta property="og:title" content="About Midnight Satellite">
+<meta property="og:description" content="A French astronomy lover sharing the sky and the galaxies. The journey is only just beginning.">
+<meta property="og:url" content="https://midnightsatellite.space/about/">
+<meta property="og:image" content="https://midnightsatellite.space/space/og.jpg">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="https://midnightsatellite.space/space/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#05060f;--ink:#eef1ff;--mut:#a9b1d6;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05);--gold:#ffd27a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1000px 600px at 80% -10%,#16204a 0,transparent 60%),var(--bg);color:var(--ink);font:18px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{font:700 18px 'Space Grotesk',sans-serif;text-decoration:none;color:var(--ink)}
+.lang{font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink)}
+h1{font:700 clamp(34px,6vw,48px)/1.1 'Space Grotesk',sans-serif;margin:24px 0 14px}
+h2{font:700 24px 'Space Grotesk',sans-serif;margin:40px 0 14px}
+.lead{font-size:21px;color:var(--mut);margin:0 0 10px}
+p{margin:0 0 14px}
+.path{list-style:none;margin:0;padding:0;border-left:2px solid rgba(255,210,122,.35)}
+.path li{position:relative;padding:0 0 22px 22px}
+.path li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(255,210,122,.6)}
+.path li.next::before{background:#05060f;border:2px solid var(--gold)}
+.path b{display:block;font:600 19px 'Space Grotesk',sans-serif}
+.path span{color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}
+.links a{text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px}
+.links a.go{background:var(--gold);color:#1a1300;border-color:var(--gold)}
+.sig{font:600 19px 'Space Grotesk',sans-serif;color:var(--gold);margin-top:20px}
+footer{display:flex;flex-wrap:wrap;gap:10px 18px;padding:40px 0;color:var(--mut);font-size:14px}
+footer a{color:var(--mut);text-decoration:none}
+[lang=fr] .en, [lang=en] .fr{display:none}
+</style>
+<script data-goatcounter="https://midnightsatellite.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(() => { const q = new URLSearchParams(location.search).get('lang'); let fr;
+  if (q) fr = q === 'fr'; else { try { const s = localStorage.getItem('ss_lang'); fr = s ? s === 'fr' : /^fr/i.test(navigator.language || ''); } catch (e) { fr = /^fr/i.test(navigator.language || ''); } }
+  if (fr) { document.documentElement.lang = 'fr'; document.title = 'À propos · Midnight Satellite'; } })();</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/explorer/">🌙 Midnight Satellite</a>
+    <a class="lang en" href="?lang=fr" onclick="try{localStorage.setItem('ss_lang','fr')}catch(e){}">FR</a>
+    <a class="lang fr" href="?lang=en" onclick="try{localStorage.setItem('ss_lang','en')}catch(e){}">EN</a>
+  </header>
+
+  <main>
+    <!-- ENGLISH -->
+    <div class="en">
+      <h1>About Midnight Satellite</h1>
+      <p class="lead">Hi, I'm Chris. I'm French, and I'm passionate about astronomy.</p>
+      <p>Midnight Satellite is my way of getting to know the sky and the galaxies better, and of sharing what I discover with anyone who is curious too. It's not a big company. It's one person, working in the evenings, learning something new every week and turning it into videos, lessons and games.</p>
+
+      <h2>My journey so far</h2>
+      <ol class="path">
+        <li><b>Looking up</b><span>It started with the night sky: the Moon, the planets, and the feeling that there is so much out there to understand.</span></li>
+        <li><b>Kennedy Space Center, Florida</b><span>Standing next to real rockets made space feel close. That visit stayed with me.</span></li>
+        <li><b>A channel at midnight</b><span>Midnight Satellite began on YouTube as late-night music for night drives and quiet thinking.</span></li>
+        <li><b>Turning to space</b><span>Little by little the channel became about space: a narrated documentary, A Journey Through Space, then short videos about one fact at a time, in English and in French.</span></li>
+        <li><b>Building Space Explorer</b><span>I wanted people to fly there themselves, not just watch. So I built a 3D map of the real Solar System that opens in any browser, then added lessons, games and a weekly treasure hunt.</span></li>
+        <li><b>Its own home</b><span>In December 2026 Space Explorer moved to midnightsatellite.space, free for everyone, with a French channel alongside the English one.</span></li>
+        <li class="next"><b>What's next</b><span>The journey is only just beginning: more galaxies on the map, more lessons, and more nights spent looking up.</span></li>
+      </ol>
+
+      <h2>Why I do it</h2>
+      <p>I love the moment when something huge suddenly makes sense: why we have seasons, why the Moon changes shape, how far away a star really is. If Space Explorer gives you or your children one of those moments, it has done its job.</p>
+      <p>Everything is free, with no ads. If you enjoy it, the best thing you can do is tell someone about it, or write to me with a question or an idea. I read everything.</p>
+      <div class="links">
+        <a class="go" href="https://midnightsatellite.space/space/">🚀 Open Space Explorer</a>
+        <a href="https://www.youtube.com/@MidnightSatellite" target="_blank" rel="noopener">▶ YouTube</a>
+        <a href="mailto:midnightsatellite.hello@gmail.com">✉️ Write to me</a>
+      </div>
+      <p class="sig">Chris, Midnight Satellite</p>
+    </div>
+
+    <!-- FRANÇAIS -->
+    <div class="fr">
+      <h1>À propos de Midnight Satellite</h1>
+      <p class="lead">Salut, moi c'est Chris. Je suis français et passionné d'astronomie.</p>
+      <p>Midnight Satellite, c'est ma façon de mieux connaître le ciel et les galaxies, et de partager ce que je découvre avec tous ceux qui sont curieux aussi. Ce n'est pas une grande entreprise. C'est une seule personne, le soir, qui apprend quelque chose de nouveau chaque semaine et le transforme en vidéos, en leçons et en jeux.</p>
+
+      <h2>Mon parcours jusqu'ici</h2>
+      <ol class="path">
+        <li><b>Lever les yeux</b><span>Tout a commencé par le ciel de nuit : la Lune, les planètes, et l'impression qu'il y a tant de choses à comprendre là-haut.</span></li>
+        <li><b>Le Kennedy Space Center, en Floride</b><span>Me tenir à côté de vraies fusées a rendu l'espace tout proche. Cette visite ne m'a jamais quitté.</span></li>
+        <li><b>Une chaîne à minuit</b><span>Midnight Satellite a commencé sur YouTube avec de la musique de fin de soirée, pour rouler la nuit et réfléchir au calme.</span></li>
+        <li><b>Cap sur l'espace</b><span>Petit à petit, la chaîne s'est tournée vers l'espace : un documentaire raconté, A Journey Through Space, puis de courtes vidéos, un fait à la fois, en anglais et en français.</span></li>
+        <li><b>Construire Space Explorer</b><span>Je voulais qu'on puisse y aller soi-même, pas seulement regarder. J'ai donc construit une carte 3D du vrai Système solaire qui s'ouvre dans n'importe quel navigateur, puis j'ai ajouté des leçons, des jeux et une chasse au trésor chaque semaine.</span></li>
+        <li><b>Sa propre maison</b><span>En décembre 2026, Space Explorer s'est installé sur midnightsatellite.space, gratuit pour tous, avec une chaîne en français à côté de l'anglaise.</span></li>
+        <li class="next"><b>La suite</b><span>Le voyage ne fait que commencer : plus de galaxies sur la carte, plus de leçons, et encore beaucoup de nuits à lever les yeux.</span></li>
+      </ol>
+
+      <h2>Pourquoi je le fais</h2>
+      <p>J'adore le moment où quelque chose d'immense devient tout à coup clair : pourquoi il y a des saisons, pourquoi la Lune change de forme, à quelle distance se trouve vraiment une étoile. Si Space Explorer vous offre, à vous ou à vos enfants, un de ces moments, il a fait son travail.</p>
+      <p>Tout est gratuit, sans publicité. Si ça vous plaît, le plus beau cadeau est d'en parler autour de vous, ou de m'écrire avec une question ou une idée. Je lis tout.</p>
+      <div class="links">
+        <a class="go" href="https://midnightsatellite.space/space/?lang=fr">🚀 Ouvrir Space Explorer</a>
+        <a href="https://www.youtube.com/@MidnightSatelliteFR" target="_blank" rel="noopener">▶ YouTube</a>
+        <a href="mailto:midnightsatellite.hello@gmail.com">✉️ M'écrire</a>
+      </div>
+      <p class="sig">Chris, Midnight Satellite</p>
+    </div>
+  </main>
+
+  <footer>
+    <span>© Midnight Satellite</span>
+    <a href="/explorer/">Space Explorer</a>
+    <a href="https://midnightsatellite.space/space/terms.html">Terms · Conditions</a>
+    <a href="https://midnightsatellite.space/space/privacy.html">Privacy · Confidentialité</a>
+  </footer>
+</div>
+</body>
+</html>
