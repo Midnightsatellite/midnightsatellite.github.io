@@ -1,0 +1,48 @@
+# Midnight Satellite – Space Explorer
+
+> Space Explorer is a free interactive 3D map of space that runs in any web browser, on computers, tablets and phones. You can fly through the real Solar System and beyond, open the planets to see what is inside, play space games and learn how space works. It has no ads and needs no sign-up, and it is in English and French. It is made for curious kids, families and grown-ups. Made by Midnight Satellite.
+
+Key facts:
+
+- Free to use. Optional tips and Galaxy coin packs support the project.
+- More than 200 worlds and objects in 3D: planets, moons, dwarf planets, comets, asteroids, stars, exoplanets, nebulae, black holes, galaxies, spacecraft, telescopes and Moon missions.
+- Every object has its own page with facts, history, photos and a quiz.
+- A continuous zoom from the Solar System out to the Milky Way and a 3D map of nearby galaxies.
+- Games for kids, grown-ups and 2 players (Galaxy Match, weekly Space Quests with badges, Planet Passport, planet battle cards and more).
+- 14 short lessons that answer kids' space questions, each with an interactive 3D scene, a video and a quiz.
+- A live "tonight's sky" page: Moon phase, visible planets, where the ISS is now and the next meteor shower.
+
+## Start here
+
+- [Space Explorer (English)](https://midnightsatellite.space/explorer/): What Space Explorer is and how to start
+- [Open the 3D app](https://midnightsatellite.space/space/): Fly to any planet, moon, star, nebula or black hole in 3D
+- [Space games](https://midnightsatellite.space/play/): Free space games for kids and grown-ups, no ads
+- [Space questions for kids](https://midnightsatellite.space/space/learn/): 14 short lessons with 3D scenes, videos and quizzes
+- [Tonight's sky](https://midnightsatellite.space/space/sky.html): Moon phase, planets, ISS live and meteor showers
+
+## Explore
+
+- [All of space in 3D](https://midnightsatellite.space/space/planets/): More than 200 worlds and objects, each with facts, photos and a quiz
+- [Earth](https://midnightsatellite.space/space/planets/earth.html): Earth in 3D, from the surface to the core
+- [The Moon](https://midnightsatellite.space/space/planets/moon.html): The Moon in 3D, what's inside and key numbers
+- [Mars](https://midnightsatellite.space/space/planets/mars.html): The red planet in 3D
+- [Jupiter](https://midnightsatellite.space/space/planets/jupiter.html): The biggest planet in 3D
+- [The ISS](https://midnightsatellite.space/space/planets/iss.html): The International Space Station
+- [The Artemis missions](https://midnightsatellite.space/space/planets/artemis.html): NASA's return to the Moon
+- [Apollo 11](https://midnightsatellite.space/space/planets/apollo-11.html): The first people on the Moon
+- [Galaxy map](https://midnightsatellite.space/space/galaxies.html): A 3D map of the nearby universe, from the Milky Way to the Shapley Supercluster
+
+## En français
+
+- [Space Explorer en français](https://midnightsatellite.space/explorateur/): Le Système solaire en 3D, gratuit, sans pub ni inscription
+- [L'application 3D en français](https://midnightsatellite.space/space/?lang=fr): Vole vers n'importe quelle planète, lune ou étoile
+- [Tout l'espace en 3D](https://midnightsatellite.space/space/planets/fr/): Plus de 200 mondes et objets, avec faits, photos et quiz
+- [Jupiter en 3D](https://midnightsatellite.space/space/planets/fr/jupiter.html): La plus grande planète, de la surface au cœur
+
+## Optional
+
+- [About Midnight Satellite](https://midnightsatellite.space/about/): The story behind Space Explorer
+- [YouTube @MidnightSatellite](https://www.youtube.com/@MidnightSatellite): Short space videos ("One Fact") filmed in Space Explorer
+- [Terms](https://midnightsatellite.space/space/terms.html)
+- [Privacy](https://midnightsatellite.space/space/privacy.html)
+- Contact: midnightsatellite.hello@gmail.com
