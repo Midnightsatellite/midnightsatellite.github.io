@@ -50,8 +50,8 @@ s = must(f'<link rel="canonical" href="{S}/explorer/">', f'<link rel="canonical"
 s = must(f'<meta property="og:url" content="{S}/explorer/">', f'<meta property="og:url" content="{S}/explorateur/">\n<meta property="og:locale" content="fr_FR">', s)
 s = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Space Explorer : volez jusqu\'à Saturne en 3D">', s, count=1)
 s = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="Un explorateur du Système solaire en 3D, gratuit dans votre navigateur, avec des quêtes spatiales pour les enfants. Par Midnight Satellite.">', s, count=1)
-s = must('''href="/explorateur/" hreflang="fr" lang="fr" title="Version française"''', '''href="/explorer/?lang=en" hreflang="en" lang="en" title="English version"''', s)
-s = must('''this.hreflang)}catch(e){}">FR</a>''', '''this.hreflang)}catch(e){}">EN</a>''', s)
+# The 'English - Français' switch (top right) shows both links; <html lang="fr"> highlights Français, so it stays as is.
+s = must('<nav class="mslang" aria-label="Language / Langue">', '<nav class="mslang" aria-label="Langue / Language">', s)
 s = must('''href="/explorateur/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('ss_lang',this.hreflang)}catch(e){}">🇫🇷 Version française</a>''',
          '''href="/explorer/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('ss_lang',this.hreflang)}catch(e){}">🇬🇧 English version</a>''', s)
 s = s.replace("new URLSearchParams(location.search).get('lang')", "'fr'")          # the page's own scripts: always French here
